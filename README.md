@@ -1,4 +1,4 @@
-# Open Source Hub 🪔
+# Open Source Hub 
 
 A simple HTML & CSS project created to help beginners take their first steps into the world of Open Source.
 
@@ -25,8 +25,5 @@ That's it! You've just made your first open-source contribution! 🎉
 - Follow the existing HTML structure.
 - Make sure your PR contains only the intended changes.
 
-## 🪔 About This Repository
-
-This repository is part of a small Diwali initiative to introduce juniors to Open Source and help them understand how Git and GitHub work through their first Pull Request.
 
 Happy contributing! 🚀
